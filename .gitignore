@@ -1,0 +1,20 @@
+# Entornos virtuales
+transcriptor-env/
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Transcripciones generadas
+transcripciones/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+faster-whisper>=0.10.0
+yt-dlp>=2023.12.30
+torch>=2.0.0
+colorama>=0.4.6
